@@ -12,7 +12,9 @@ the pages. Three rankers battle it out here:
 import math
 from collections import Counter, defaultdict
 from Articles import ARTICLES
+print("Articles imported successfully!")
 
+print("Number of articles:", len(ARTICLES))
 
 # ---------------------------------------------------------------
 # Step 1 (given): text -> lowercase words
