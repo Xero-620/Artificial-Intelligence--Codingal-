@@ -1,0 +1,27 @@
+SOUND DETECTIVE (Codingal AI Expert, Module 6 Lesson 1) - your starter
+
+What is in this folder
+  sound_detective.py         the program you finish today (TODO 1 to TODO 3)
+  models/yamnet/             the AI model (yamnet.onnx, 16 MB) and its 521 sound names; keep this folder here
+  test_sounds.wav            a test recording: speech, applause, knocks, a whistle, a doorbell and a cat
+  requirements.txt           the packages, for installing by hand if you want to
+  test_sounds_CREDITS.txt    where the test sounds come from
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python sound_detective.py
+     The first run installs numpy, onnxruntime, opencv-python, soundfile and sounddevice by itself (internet needed
+     once). By hand it is:  python -m pip install -r requirements.txt
+  3. A window opens. Allow Python to use the microphone if your computer asks.
+  4. No microphone? Run:  python sound_detective.py --file test_sounds.wav
+     Add --test to print what the AI hears every half second instead of opening a window.
+  5. Stop: press q in the window. Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the model (3 min): run the starter, read the (given) notes A to F, answer: how many numbers does YAMNet
+          get each time, how many sound names does it know, and what does the headline say before you write anything?
+  Step 2  TODO 1 (4 min): run YAMNet and get the spectrogram.
+  Step 3  TODO 2 (5 min): turn 521 scores into the 3 best guesses.
+  Step 4  TODO 3 (3 min): name the sound only when the AI is sure enough.
+  Step 5  Test it (3 min): six sounds, right / wrong / Not sure; try SURE = 0.15 and 0.6; press s to save
+          sound_detective.png and show it.

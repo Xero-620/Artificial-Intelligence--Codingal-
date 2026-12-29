@@ -1,0 +1,5 @@
+yamnet.onnx: Google's YAMNet audio event classifier (521 AudioSet classes, MobileNet v1, 16 kHz mono waveform in).
+Original: TensorFlow Models research/audioset/yamnet, https://github.com/tensorflow/models (Apache License 2.0, see LICENSE).
+ONNX conversion (tf2onnx, unchanged weights) from https://huggingface.co/zeropointnine/yamnet-onnx (tagged apache-2.0).
+yamnet_class_map.csv: class names from the AudioSet ontology (Google, CC BY 4.0 / CC BY-SA 4.0 per AudioSet; keep this credit).
+Input: float32 waveform, 16 kHz, values -1..1, any length >= 0.975 s. Output 0: scores [frames, 521] (one frame per 0.48 s).

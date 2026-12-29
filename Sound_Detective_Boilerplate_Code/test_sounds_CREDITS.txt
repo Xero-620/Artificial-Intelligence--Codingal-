@@ -1,0 +1,12 @@
+test_sounds.wav: a 23-second test recording for Sound Detective and Sound Bingo (16,000 numbers a second, mono).
+Made by the Codingal curriculum team on Dec 5, 2026 from these openly licensed clips (Wikimedia Commons), with
+quiet room hiss added between them. No real person's voice is used.
+
+  0.5 -  4.0 s  speech     synthetic voice made with Kokoro-82M (Apache-2.0); text: "My favourite subject is science,
+                           and I want to build robots when I grow up."
+  5.0 -  8.0 s  applause   "Applause ii.ogg" by thore, public domain      https://commons.wikimedia.org/wiki/File:Applause_ii.ogg
+  9.0 - 10.8 s  knocks     "Knock on door.wav" by Asud12, CC0              https://commons.wikimedia.org/wiki/File:Knock_on_door.wav
+ 11.8 - 14.7 s  whistling  "Soft whistle.ogg" by stilgar, public domain    https://commons.wikimedia.org/wiki/File:Soft_whistle.ogg
+ 15.7 - 18.7 s  doorbell   "Electronic doorbell.ogg" by drb400atx, CC0     https://commons.wikimedia.org/wiki/File:Electronic_doorbell.ogg
+ 19.7 - 22.2 s  cat        "Meow of a pleading cat.oga" by Heismark, public domain
+                           https://commons.wikimedia.org/wiki/File:Meow_of_a_pleading_cat.oga
