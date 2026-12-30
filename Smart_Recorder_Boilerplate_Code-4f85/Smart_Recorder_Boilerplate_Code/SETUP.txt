@@ -1,0 +1,31 @@
+SMART RECORDER (Codingal AI Expert, Module 6 Lesson 2) - your starter
+
+What is in this folder
+  smart_recorder.py          the program you finish today (TODO 1 to TODO 4)
+  test_talk.wav              a test recording: three sentences with long pauses, a doorbell and knocks (26 s)
+  test_shoutout.wav          a second test recording, for the assignment (10-Second Challenge)
+  requirements.txt           the packages, for installing by hand if you want to
+  test_clips_CREDITS.txt     where the test sounds come from
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python smart_recorder.py
+     The first run installs numpy, onnxruntime, opencv-python, soundfile and sounddevice by itself, and downloads the
+     Silero VAD model (1.9 MB) into a new "models" folder next to the program. Internet is needed once; after that it
+     works offline. By hand the packages are:  python -m pip install -r requirements.txt
+  3. A window opens. Allow Python to use the microphone if your computer asks.
+  4. No microphone? Run:  python smart_recorder.py --file test_talk.wav
+     Add --test to print what the AI hears about every half second instead of opening a window.
+  5. Press s to save, q to save and quit. Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the model (3 min): run the starter, read the (given) notes A to G, answer: how many numbers are in one
+          frame, how many frames a second, and why does the window say "Waiting for a voice" while you talk?
+  Step 2  TODO 1 (4 min): ask Silero VAD for the speech chance of each frame, and keep its memory.
+  Step 3  TODO 2 (3 min): turn the chance into yes or no with two thresholds, START and STOP.
+  Step 4  TODO 3 (2 min): hold on for 0.2 s through short pauses.
+  Step 5  TODO 4 (3 min): keep the speech frames, plus the 0.2 s before each start.
+  Step 6  Test it (3 min): record yourself with long pauses, play smart_recording.wav, try HOLD = 15 and HOLD = 1.
+
+If the first run says "ValueError: unknown url type", ask your teacher for the model file M6_model_silero_vad.zip and
+unzip it next to the program, so that models/silero_vad/silero_vad.onnx exists.
