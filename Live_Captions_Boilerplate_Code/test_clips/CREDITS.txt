@@ -1,0 +1,17 @@
+Test clips for Live Captions and the Debate Warm-Up Coach (16,000 numbers a second, mono). No real person's voice is used.
+Made by the Codingal curriculum team (Nov 5 and Dec 5, 2026), with quiet room hiss added around the sounds.
+
+talk.wav              synthetic voice (Kokoro-82M, voice am_michael, Apache-2.0):
+                      "My favourite subject is science, and I want to build robots when I grow up."
+long_pauses.wav       synthetic voices (Kokoro-82M, voices bf_emma and af_heart, Apache-2.0), with 4-second quiet gaps:
+                      "Good morning, everyone. Today our class is making live captions." (gap)
+                      "Today we are building live captions. The computer listens and writes down every word I say." (gap)
+                      "Captions help people who cannot hear the sound."
+not_speech.wav        nobody talks: applause, then a cat
+                      "Applause ii.ogg" by thore, public domain       https://commons.wikimedia.org/wiki/File:Applause_ii.ogg
+                      "Meow of a pleading cat.oga" by Heismark, public domain
+                      https://commons.wikimedia.org/wiki/File:Meow_of_a_pleading_cat.oga
+twister_seashells.wav    Kokoro-82M af_bella:   "She sells seashells by the seashore."
+twister_peter_piper.wav  Kokoro-82M am_adam:    "Peter Piper picked a peck of pickled peppers."
+twister_woodchuck.wav    Kokoro-82M bf_emma:    "How much wood would a woodchuck chuck if a woodchuck could chuck wood?"
+twister_sea_door.wav     Kokoro-82M af_bella:   "She sells sea shells by the sea door."  (a mistake on purpose)

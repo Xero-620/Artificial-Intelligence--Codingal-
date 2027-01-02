@@ -1,0 +1,6 @@
+15:28:14  Whisper heard 0.0 s of the 3.0 s recording
+
+15:28:24  Whisper heard 2.6 s of the 2.7 s recording
+[  0.2 s -   2.2 s] can see something.
+[  2.2 s -   3.2 s] Hi.
+

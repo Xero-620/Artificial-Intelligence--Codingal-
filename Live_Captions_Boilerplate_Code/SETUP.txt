@@ -1,0 +1,28 @@
+LIVE CAPTIONS (Codingal AI Expert, Module 6 Lesson 3) - your starter
+
+What is in this folder
+  live_captions.py      the program you finish today (TODO 1 to TODO 3)
+  test_clips/           small test recordings (no real person's voice) and CREDITS.txt
+  requirements.txt      the packages, for installing by hand if you want to
+  The AI model is NOT in this zip. The first run downloads it once (64 MB) into a "models" folder next to the program.
+
+How to run it
+  1. Unzip the whole folder. Open a terminal inside it.
+  2. Run:  python live_captions.py
+     The first run installs numpy, sounddevice and faster-whisper by itself, then downloads the Whisper base model
+     (64 MB) once. Internet is needed only for this first run. By hand it is:  python -m pip install -r requirements.txt
+  3. Press Enter, say a sentence, press Enter. The caption appears with its start and end time.
+     Allow Python to use the microphone if your computer asks. Type q and Enter to stop.
+  4. No microphone? Run:  python live_captions.py --file test_clips/long_pauses.wav test_clips/not_speech.wav
+     Add --test to leave out the timing.
+  5. Every caption is also saved in captions.txt. Errors appear in the terminal.
+
+Activity steps
+  Step 1  Meet the model (3 min): read the (given) notes A to F. How big is the download, how many numbers a second
+          does Whisper listen to, what is USE_VAD for, and what does every clip print before you write anything?
+  Step 2  TODO 1 (4 min): ask Whisper to transcribe, and turn segments into a list.
+  Step 3  TODO 2 (4 min): turn every segment into a caption line with its times.
+  Step 4  TODO 3 (4 min): switch on the Silero VAD filter and report what it kept.
+  Step 5  Test it (3 min): read a sentence from a book, work out the word error rate, try USE_VAD = False on
+          not_speech.wav, open captions.txt and take a screenshot.
+
